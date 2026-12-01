@@ -19,5 +19,7 @@ Hi，我是屿川 I’m Xiaojiuran. 希望你能称呼我为屿川 这里是我�
 
 - 主页：https://www.zenlydsp.top
 
+- 博客：https://blog.zenlydsp.top
+
 
 > “一些碎碎念写在这里。”
