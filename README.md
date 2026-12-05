@@ -23,5 +23,7 @@ Hi，我是屿川 I’m Xiaojiuran. 希望你能称呼我为屿川 这里是我�
 
 - 浏览器扩展插件：https://lemon.zenlydsp.top/zh-CN/
 
+ 来意请备注 不然不通过
+
 
 > “一些碎碎念写在这里”
